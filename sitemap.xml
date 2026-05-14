@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://anthonyleopaluzzi.com/</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://anthonyleopaluzzi.com/images/dad_army_portrait.jpg</image:loc>
+      <image:title>Anthony Leo Paluzzi — U.S. Army portrait</image:title>
+      <image:caption>Anthony Leo Paluzzi, United States Army, early 1970s. Bronze Star recipient.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://anthonyleopaluzzi.com/images/paluzzi_family.jpg</image:loc>
+      <image:title>The Paluzzi family of Quincy, Massachusetts</image:title>
+      <image:caption>Anthony Leo Paluzzi (far right) with his seven siblings and parents, Quincy, MA.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://anthonyleopaluzzi.com/images/dad_homecoming.jpg</image:loc>
+      <image:title>Anthony Leo Paluzzi home from Vietnam</image:title>
+      <image:caption>Anthony Leo Paluzzi with his father at his coming home party from Vietnam.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://anthonyleopaluzzi.com/images/dad_brandon_gary.jpg</image:loc>
+      <image:title>Anthony Leo Paluzzi with sons Brandon and Gary</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anthonyleopaluzzi.com/images/dad_and_wendy.jpg</image:loc>
+      <image:title>Anthony Leo Paluzzi and Wendy Cooke Paluzzi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anthonyleopaluzzi.com/images/grampa_grandbaby.jpg</image:loc>
+      <image:title>Anthony Leo Paluzzi as a grandfather</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anthonyleopaluzzi.com/images/three_generations.jpg</image:loc>
+      <image:title>Three generations of Paluzzis</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anthonyleopaluzzi.com/images/dad_with_anthony_dog.jpg</image:loc>
+      <image:title>Anthony Leo Paluzzi at home with his dog</image:title>
+    </image:image>
+  </url>
+</urlset>
