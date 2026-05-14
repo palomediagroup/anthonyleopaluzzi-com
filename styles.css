@@ -1,5 +1,5 @@
 /* =========================================================
-   Anthony Leo Paluzzi — Tribute Site
+   Anthony Leo Paluzzi Tribute Site
    Direction: Bronze & Navy military tribute
    ========================================================= */
 
@@ -59,7 +59,7 @@ a:hover { color: var(--bronze); }
 }
 .skip:focus { left: 1rem; top: 1rem; }
 
-/* Top ribbon — bronze pinstripe over navy */
+/* Top ribbon: bronze pinstripe over navy */
 .ribbon {
   height: 6px;
   background: linear-gradient(90deg,
@@ -219,6 +219,14 @@ a:hover { color: var(--bronze); }
   color: var(--cream-soft);
   margin: 0 0 2rem;
   font-style: italic;
+}
+.hero-dates .dot,
+.closing-dates .dot {
+  display: inline-block;
+  margin: 0 0.6em;
+  color: var(--bronze);
+  font-style: normal;
+  transform: translateY(-0.05em);
 }
 
 .hero-honors {

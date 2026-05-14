@@ -1,4 +1,4 @@
-# Anthony Leo Paluzzi (1951–2024)
+# Anthony Leo Paluzzi (1951-2024)
 
 A tribute site to my dad, Anthony Leo Paluzzi.
 
@@ -31,10 +31,10 @@ DNS propagation usually finishes in under an hour, sometimes minutes.
 
 ## Editing
 
-- `index.html` – all copy and structure
-- `styles.css` – the bronze and navy theme
-- `images/` – every photo from the original Notion page, optimized
-- `sitemap.xml` – search engine map (update `lastmod` when you add content)
+- `index.html`: all copy and structure
+- `styles.css`: the bronze and navy theme
+- `images/`: every photo from the original Notion page, optimized
+- `sitemap.xml`: search engine map (update `lastmod` when you add content)
 
 ## What's in the SEO layer
 
