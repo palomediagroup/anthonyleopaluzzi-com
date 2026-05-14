@@ -715,14 +715,12 @@ a:hover { color: var(--bronze); }
     gap: 1rem;
   }
   .legacy-grid { grid-template-columns: 1fr 1fr; }
-  .legacy-grid .figure:nth-child(3) { grid-column: 1 / -1; max-width: 60%; margin: 0 auto; }
 }
 
 @media (max-width: 520px) {
   body { font-size: 16px; }
   .nav { padding: 1rem 1.25rem; }
-  .legacy-grid { grid-template-columns: 1fr; }
-  .legacy-grid .figure:nth-child(3) { max-width: 100%; }
+  .legacy-grid { grid-template-columns: 1fr 1fr; }
   .hero-name .name-first,
   .hero-name .name-middle,
   .hero-name .name-last { font-size: 2.6rem; }

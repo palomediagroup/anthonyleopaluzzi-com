@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://anthonyleopaluzzi.com/</loc>
-    <lastmod>2026-05-13</lastmod>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -40,6 +40,27 @@
     <image:image>
       <image:loc>https://anthonyleopaluzzi.com/images/dad_with_anthony_dog.jpg</image:loc>
       <image:title>Anthony Leo Paluzzi at home with his dog</image:title>
+    </image:image>
+    <image:image>
+    <image:image>
+      <image:loc>https://anthonyleopaluzzi.com/images/dad_grandson_mower.jpg</image:loc>
+      <image:title>Anthony Leo Paluzzi mowing the lawn with his grandson</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anthonyleopaluzzi.com/images/grampa_grandson_bookfair.jpg</image:loc>
+      <image:title>Anthony Leo Paluzzi at the school book fair with his grandson</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anthonyleopaluzzi.com/images/dad_grandson_dog.jpg</image:loc>
+      <image:title>Anthony Leo Paluzzi with his grandson and the family dog</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anthonyleopaluzzi.com/images/three_gens_party.jpg</image:loc>
+      <image:title>Three generations of Paluzzis at a family party</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anthonyleopaluzzi.com/images/dad_talking_outside.jpg</image:loc>
+      <image:title>Anthony Leo Paluzzi outside with a friend</image:title>
     </image:image>
   </url>
 </urlset>
